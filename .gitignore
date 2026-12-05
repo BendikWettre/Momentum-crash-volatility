@@ -1,0 +1,23 @@
+# Data: raw downloads and generated files (see README for sources)
+raw/
+processed/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# LaTeX build files
+*.aux
+*.log
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.out
+*.bbl
+*.blg

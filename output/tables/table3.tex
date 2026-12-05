@@ -1,0 +1,19 @@
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{$R_{WML,t}$} & \multicolumn{2}{c}{Crash indicator} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & In-sample & Real-time & In-sample & Real-time \\
+\midrule
+$\lambda = \mathrm{Cov}(ERV, VIX^2)/\mathrm{Var}(VIX^2)$ & 0.712 & 0.766 & 0.712 & 0.766 \\
+$\mathrm{Var}(VRP)/\mathrm{Var}(VIX^2)$ & 0.273 & 0.306 & 0.273 & 0.306 \\
+$\mathrm{Corr}(ERV, VRP)$ & 0.036 & -0.142 & 0.036 & -0.142 \\
+$\hat b_{VIX}$ (VIX$^2$ alone) & -35.7 & -35.7 & 1.70 & 1.70 \\
+$\hat b_{ERV}$ (joint) & -57.2 & -53.2 & 2.11 & 2.04 \\
+$\hat b_{VRP}$ (joint) & 17.3 & 21.5 & 0.67 & 0.57 \\
+$\hat\lambda \hat b_{ERV} + (1-\hat\lambda)\hat b_{VRP}$ & -35.7 & -35.7 & 1.70 & 1.70 \\
+$\hat b_{VIX}/\hat b_{ERV}$ & 0.624 & 0.671 & 0.803 & 0.831 \\
+\midrule
+$H_0$: $b_{VRP} = 0$, NW $t$ [bootstrap $p$] & 0.60 [0.721] & 0.82 [0.452] & 0.75 [0.409] & 0.67 [0.478] \\
+$H_0$: $b_{ERV} = b_{VRP}$, NW $t$ [bootstrap $p$] & -2.20 [0.174] & -3.03 [0.039] & 1.43 [0.340] & 1.98 [0.106] \\
+\bottomrule
+\end{tabular}
